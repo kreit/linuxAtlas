@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Linux Atlas: 30 Distributions Compared</title>
+    <meta
+      name="claude:search"
+      content="An interactive pastel guide to 30 Linux distributions. Take the matchmaker quiz, browse and filter the atlas, compare up to four distros on a radar chart, translate package manager commands, learn release models and app formats, and tick off an install checklist. Also known as a Linux distro chooser or comparison chart."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href ="stylesheet.css"/>
+  </head>
+  <body>
+    <header class="nav">
+      <div class="logo">Linux Atlas <span>30 distros</span></div>
+      <nav class="nav-links">
+        <a href="#quiz">Matchmaker</a>
+        <a href="#atlas">30-Distro Atlas</a>
+        <a href="#compare">Compare</a>
+        <a href="#rosetta">Package Rosetta</a>
+        <a href="#models">Release models</a> <a href="#formats">App formats</a>
+        <a href="#desktops">Desktops &amp; init</a>
+        <a href="#install">Install checklist</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="kicker">Families, trade-offs and software ecosystems</div>
+          <h1>Every Major Form of Linux, Mapped.</h1>
+          <p>
+            Linux isn't one operating system — it's an ecosystem of families,
+            release models, package managers, and philosophies. Explore 30
+            distributions side by side, test your fit in the matchmaker, and
+            translate commands across package managers.
+          </p>
+          <div class="stat-row">
+            <div class="stat"><b>30</b><small>Distributions</small></div>
+            <div class="stat"><b>6</b><small>Major Families</small></div>
+            <div class="stat"><b>9</b><small>Package Managers</small></div>
+          </div>
+        </div>
+        <div class="lineage-box">
+          <div
+            style="
+              font: 600 11px var(--mono);
+              color: var(--muted);
+              margin-bottom: 6px;
+            "
+          >
+            Family lineage: click a root or a branch
+          </div>
+          <svg
+            viewBox="0 0 460 250"
+            role="img"
+            aria-label="Linux distribution family tree"
+          >
+            <path
+              d="M85,38 L155,38 M85,84 L155,84 M85,130 L155,130 M85,176 L155,176"
+              stroke="#cdbfe9"
+              stroke-width="1.5"
+              fill="none"
+            />
+            <g class="ln-node" data-fam="Debian/Ubuntu">
+              <rect
+                x="8"
+                y="20"
+                width="84"
+                height="34"
+                rx="6"
+                fill="#ffffff"
+                stroke="#6aa6e6"
+              />
+              <text
+                x="50"
+                y="41"
+                fill="#352f4d"
+                font-size="11"
+                text-anchor="middle"
+                font-family="JetBrains Mono"
+              >
+                Debian
+              </text>
+            </g>
+            <g class="ln-node" data-id="ubuntu">
+              <rect
+                x="155"
+                y="20"
+                width="110"
+                height="34"
+                rx="6"
+                fill="#ffffff"
+                stroke="#6aa6e6"
+              />
+              <text
+                x="210"
+                y="41"
+                fill="#352f4d"
+                font-size="11"
+                text-anchor="middle"
+                font-family="JetBrains Mono"
+              >
+                Ubuntu / Mint
+              </text>
+            </g>
+            <g class="ln-node" data-id="kali">
+              <rect
+                x="280"
+                y="20"
+                width="170"
+                height="34"
+                rx="6"
+                fill="#ffffff"
+                stroke="#ddd4f2"
+              />
+              <text
+                x="365"
+                y="41"
+                fill="#6b6688"
+                font-size="10.5"
+                text-anchor="middle"
+                font-family="JetBrains Mono"
+              >
+                Pop!_OS · Kali · Tails
+              </text>
+            </g>
+
+            <g class="ln-node" data-fam="Fedora/RHEL">
+              <rect
+                x="8"
+                y="66"
+                width="84"
+                height="34"
+                rx="6"
+                fill="#ffffff"
+                stroke="#58bd98"
+              />
+              <text
+                x="50"
+                y="87"
+                fill="#352f4d"
+                font-size="11"
+                text-anchor="middle"
+                font-family="JetBrains Mono"
+              >
+                Red Hat
+              </text>
+            </g>
+            <g class="ln-node" data-id="fedora">
+              <rect
+                x="155"
+                y="66"
+                width="110"
+                height="34"
+                rx="6"
+                fill="#ffffff"
+                stroke="#58bd98"
+              />
+              <text
+                x="210"
+                y="87"
+                fill="#352f4d"
+                font-size="11"
+                text-anchor="middle"
+                font-family="JetBrains Mono"
+              >
+                Fedora 45
+              </text>
+            </g>
+            <g class="ln-node" data-id="bazzite">
+              <rect
+                x="280"
+                y="66"
+                width="170"
+                height="34"
+                rx="6"
+                fill="#ffffff"
+                stroke="#ddd4f2"
+              />
+              <text
+                x="365"
+                y="87"
+                fill="#6b6688"
+                font-size="10.5"
+                text-anchor="middle"
+                font-family="JetBrains Mono"
+              >
+                Bazzite · Nobara · Rocky
+              </text>
+            </g>
+
+            <g class="ln-node" data-fam="Arch">
+              <rect
+                x="8"
+                y="112"
+                width="84"
+                height="34"
+                rx="6"
+                fill="#ffffff"
+                stroke="#e3b44f"
+              />
+              <text
+                x="50"
+                y="133"
+                fill="#352f4d"
+                font-size="11"
+                text-anchor="middle"
+                font-family="JetBrains Mono"
+              >
+                Arch
+              </text>
+            </g>
+            <g class="ln-node" data-id="cachyos">
+              <rect
+                x="155"
+                y="112"
+                width="110"
+                height="34"
+                rx="6"
+                fill="#ffffff"
+                stroke="#e3b44f"
+              />
+              <text
+                x="210"
+                y="133"
+                fill="#352f4d"
+                font-size="11"
+                text-anchor="middle"
+                font-family="JetBrains Mono"
+              >
+                CachyOS
+              </text>
+            </g>
+            <g class="ln-node" data-id="steamos">
+              <rect
+                x="280"
+                y="112"
+                width="170"
+                height="34"
+                rx="6"
+                fill="#ffffff"
+                stroke="#ddd4f2"
+              />
+              <text
+                x="365"
+                y="133"
+                fill="#6b6688"
+                font-size="10.5"
+                text-anchor="middle"
+                font-family="JetBrains Mono"
+              >
+                Endeavour · Manjaro · SteamOS
+              </text>
+            </g>
+
+            <g class="ln-node" data-fam="openSUSE">
+              <rect
+                x="8"
+                y="158"
+                width="84"
+                height="34"
+                rx="6"
+                fill="#ffffff"
+                stroke="#9a82e8"
+              />
+              <text
+                x="50"
+                y="179"
+                fill="#352f4d"
+                font-size="11"
+                text-anchor="middle"
+                font-family="JetBrains Mono"
+              >
+                SUSE
+              </text>
+            </g>
+            <g class="ln-node" data-id="tumbleweed">
+              <rect
+                x="155"
+                y="158"
+                width="110"
+                height="34"
+                rx="6"
+                fill="#ffffff"
+                stroke="#9a82e8"
+              />
+              <text
+                x="210"
+                y="179"
+                fill="#352f4d"
+                font-size="11"
+                text-anchor="middle"
+                font-family="JetBrains Mono"
+              >
+                Tumbleweed
+              </text>
+            </g>
+            <g class="ln-node" data-id="leap">
+              <rect
+                x="280"
+                y="158"
+                width="170"
+                height="34"
+                rx="6"
+                fill="#ffffff"
+                stroke="#ddd4f2"
+              />
+              <text
+                x="365"
+                y="179"
+                fill="#6b6688"
+                font-size="10.5"
+                text-anchor="middle"
+                font-family="JetBrains Mono"
+              >
+                openSUSE Leap 16
+              </text>
+            </g>
+
+            <g class="ln-node" data-fam="Independent">
+              <rect
+                x="8"
+                y="204"
+                width="442"
+                height="34"
+                rx="6"
+                fill="#ffffff"
+                stroke="#e87a92"
+              />
+              <text
+                x="229"
+                y="225"
+                fill="#352f4d"
+                font-size="11"
+                text-anchor="middle"
+                font-family="JetBrains Mono"
+              >
+                Independent Roots: NixOS · Void · Gentoo · Alpine · Slackware ·
+                Puppy
+              </text>
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <!-- 1. MATCHMAKER QUIZ -->
+      <section class="blk" id="quiz">
+        <div class="sec-head">
+          <h2>Distro Matchmaker</h2>
+          <span>Answer four questions</span>
+        </div>
+        <div class="quiz-box">
+          <div class="quiz-grid">
+            <label style="font: 600 12px var(--mono); color: var(--muted)"
+              >1. Experience Level
+              <select id="qExp" style="margin-top: 6px">
+                <option value="beginner">
+                  New to Linux (want it to just work)
+                </option>
+                <option value="intermediate">Comfortable with terminal</option>
+                <option value="advanced">Power user / love tinkering</option>
+              </select>
+            </label>
+            <label style="font: 600 12px var(--mono); color: var(--muted)"
+              >2. Primary Goal
+              <select id="qGoal" style="margin-top: 6px">
+                <option value="daily">Daily Driver / School &amp; Work</option>
+                <option value="gaming">PC Gaming / Handheld</option>
+                <option value="dev">Software Dev / Containers</option>
+                <option value="server">Home Server / Enterprise</option>
+                <option value="privacy">Privacy / Security</option>
+                <option value="old">Revive Old Hardware</option>
+              </select>
+            </label>
+            <label style="font: 600 12px var(--mono); color: var(--muted)"
+              >3. Update Style
+              <select id="qModel" style="margin-top: 6px">
+                <option value="any">No preference</option>
+                <option value="Fixed">Fixed / LTS (predictable)</option>
+                <option value="Rolling">Rolling (always latest)</option>
+                <option value="Immutable">
+                  Immutable / Atomic (unbreakable)
+                </option>
+              </select>
+            </label>
+            <label style="font: 600 12px var(--mono); color: var(--muted)"
+              >4. GPU / Hardware
+              <select id="qGpu" style="margin-top: 6px">
+                <option value="amd">AMD / Intel (open drivers)</option>
+                <option value="nvidia">NVIDIA (need easy drivers)</option>
+                <option value="low">Low-RAM / Older PC (&lt;4 GB)</option>
+              </select>
+            </label>
+          </div>
+          <button class="btn" id="runQuiz">Find My Top 3 Distros</button>
+          <div class="quiz-res" id="quizRes"></div>
+        </div>
+      </section>
+
+      <!-- 2. 30-DISTRO ATLAS -->
+      <section class="blk" id="atlas">
+        <div class="sec-head">
+          <h2>The 30-Distro Atlas</h2>
+          <span id="atlasCount">30 of 30 shown</span>
+        </div>
+        <div class="filters">
+          <input
+            type="text"
+            id="fSearch"
+            placeholder="Search distro, package manager, DE…"
+            aria-label="Search distros"
+          />
+          <select id="fFam" aria-label="Filter by family">
+            <option value="All">All Families</option>
+            <option>Debian/Ubuntu</option>
+            <option>Fedora/RHEL</option>
+            <option>Arch</option>
+            <option>openSUSE</option>
+            <option>Independent</option>
+            <option>Security/Specialized</option>
+          </select>
+          <select id="fModel" aria-label="Filter by release model">
+            <option value="All">All Release Models</option>
+            <option value="Fixed">Fixed / LTS</option>
+            <option value="Rolling">Rolling</option>
+            <option value="Immutable">Immutable / Atomic</option>
+            <option value="Source">Source / Declarative</option>
+          </select>
+          <select id="fSkill" aria-label="Filter by skill">
+            <option value="All">All Skill Levels</option>
+            <option>Beginner</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+          </select>
+        </div>
+        <div class="legend" id="famLegend" aria-label="Family colors"></div>
+        <div class="atlas-layout">
+          <div class="distro-grid" id="distroGrid"></div>
+          <aside
+            class="inspector"
+            id="inspector"
+            aria-label="Selected distribution details"
+          ></aside>
+        </div>
+      </section>
+
+      <!-- 3. SIDE-BY-SIDE COMPARISON -->
+      <section class="blk" id="compare">
+        <div class="sec-head">
+          <h2>Side-by-Side Comparison Matrix</h2>
+          <span>Pick up to four</span>
+        </div>
+        <div class="cmp-pickers" id="cmpPickers"></div>
+        <div class="cmp-wrap">
+          <div class="radar-card">
+            <div
+              style="
+                font: 600 11.5px var(--mono);
+                color: var(--muted);
+                margin-bottom: 8px;
+              "
+            >
+              Five-axis profile
+            </div>
+            <svg
+              id="radarSvg"
+              viewBox="0 0 300 290"
+              width="280"
+              height="270"
+              role="img"
+              aria-label="Distribution comparison radar chart"
+            ></svg>
+            <div
+              id="radarLegend"
+              style="
+                display: flex;
+                flex-wrap: wrap;
+                gap: 8px;
+                justify-content: center;
+                font: 11.5px var(--mono);
+                margin-top: 6px;
+              "
+            ></div>
+          </div>
+          <div class="table-wrap">
+            <table id="cmpTable"></table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. PACKAGE MANAGER ROSETTA STONE -->
+      <section class="blk" id="rosetta">
+        <div class="sec-head">
+          <h2>Package Manager Rosetta Stone</h2>
+          <span>Nine ecosystems translated</span>
+        </div>
+        <p style="color: var(--muted); margin-top: 0">
+          Pick an action to see the exact command across every major Linux
+          package family:
+        </p>
+        <div class="chips" id="rosActions"></div>
+        <div class="rosetta-grid" id="rosGrid"></div>
+      </section>
+
+      <section class="blk" id="models">
+        <div class="sec-head">
+          <h2>Release Models, Explained</h2>
+          <span>How updates reach you</span>
+        </div>
+        <p class="lede">
+          The release model shapes your daily life more than the logo does. Pick
+          the one that matches how you feel about change.
+        </p>
+        <div class="chips" id="modTabs"></div>
+        <div class="quiz-box" id="modDetail"></div>
+      </section>
+      <section class="blk" id="formats">
+        <div class="sec-head">
+          <h2>One App, Many Packaging Formats</h2>
+          <span>Native, Flatpak, Snap, AppImage, containers</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Format</th>
+                <th>Sandboxed</th>
+                <th>Updates</th>
+                <th>Best for</th>
+                <th>Trade-off</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><b>Native (.deb, .rpm, pacman)</b></td>
+                <td>No</td>
+                <td>With the system, via the package manager</td>
+                <td>Drivers, CLI tools, anything deeply integrated</td>
+                <td>Versions follow your distro&rsquo;s release model</td>
+              </tr>
+              <tr>
+                <td><b>Flatpak</b></td>
+                <td>Yes (portals)</td>
+                <td>Per app, from Flathub or a remote</td>
+                <td>Current desktop apps on any distro</td>
+                <td>Larger downloads; permission tuning with Flatseal</td>
+              </tr>
+              <tr>
+                <td><b>Snap</b></td>
+                <td>Yes (confinement)</td>
+                <td>Automatic, controlled by Canonical&rsquo;s store</td>
+                <td>Ubuntu servers, IoT, vendor-supported apps</td>
+                <td>Slower first launch; one central store</td>
+              </tr>
+              <tr>
+                <td><b>AppImage</b></td>
+                <td>No</td>
+                <td>Manual, or built-in updater</td>
+                <td>Trying software without installing it</td>
+                <td>No menu integration unless you add it</td>
+              </tr>
+              <tr>
+                <td><b>Distrobox / Toolbox</b></td>
+                <td>Partly (shares your home)</td>
+                <td>Whatever the guest distro uses</td>
+                <td>Using AUR or apt tools on an immutable host</td>
+                <td>Extra mental layer: which container has what?</td>
+              </tr>
+              <tr>
+                <td><b>Nix / Homebrew</b></td>
+                <td>No</td>
+                <td>On demand, per user</td>
+                <td>Reproducible dev tools without root</td>
+                <td>Separate store; learning curve for Nix</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <!-- 5. DESKTOPS & INIT SYSTEMS -->
+      <section class="blk" id="desktops">
+        <div class="sec-head">
+          <h2>Desktop Environments &amp; Init Systems</h2>
+          <span>Mix and match</span>
+        </div>
+        <div class="chips" id="deTabs"></div>
+        <div class="quiz-box" id="deDetail"></div>
+      </section>
+
+      <section class="blk" id="install">
+        <div class="sec-head">
+          <h2>Before You Install: a Checklist</h2>
+          <span id="ckTxt">0 of 8 done</span>
+        </div>
+        <div class="bar" aria-hidden="true"><i id="ckBar"></i></div>
+        <div class="ck-list" id="ckList"></div>
+      </section>
+      <footer>
+        Linux Atlas — Grounded in 2025–2026 release data (Ubuntu 26.04 LTS,
+        Fedora 45, Debian 13 Trixie, Pop!_OS 26.04 LTS, Mint 22.3 / LMDE 7,
+        openSUSE Leap 16.0). Note: Intel discontinued Clear Linux OS in July
+        2025.
+      </footer>
+    </main>
+    <div class="toast" id="toast">Copied</div>
+  <script src="atlasLinux.js"></script>
+  </body>
+</html>
